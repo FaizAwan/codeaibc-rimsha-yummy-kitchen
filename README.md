@@ -1,2 +1,5 @@
-# codeaibc-rimsha-yummy-kitchen
-yummy kitchen by Rimsha
+# yummy kitchen
+
+Built by **Rimsha** with CodeAIBC Studio.
+
+Live website: https://codeaibc.commandercity.org/rimsha/yummy-kitchen/

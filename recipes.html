@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Recipe Library – Pakistani, Indian & Chinese</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header class="portion-header">
+    <a class="back-link" href="index.html">← Back to Chicken Karahi</a>
+    <h1>Recipe Library</h1>
+    <p class="subtitle">Pakistani, Indian and Chinese recipes. Pick a cuisine or search by name.</p>
+  </header>
+
+  <main class="container portion-container">
+    <section class="card portion-card">
+      <div class="library-toolbar">
+        <input type="search" id="search" placeholder="Search recipes…" aria-label="Search recipes" />
+        <div class="chips" id="cuisine-filters"></div>
+      </div>
+      <p class="hint" id="result-count"></p>
+    </section>
+
+    <section class="recipe-grid" id="recipe-grid"></section>
+  </main>
+
+  <footer class="footer">
+    <p>Click any recipe to open its ingredients and steps.</p>
+  </footer>
+
+  <script src="js/data/pakistani.js"></script>
+  <script src="js/data/indian.js"></script>
+  <script src="js/data/chinese.js"></script>
+  <script src="js/library.js"></script>
+</body>
+</html>

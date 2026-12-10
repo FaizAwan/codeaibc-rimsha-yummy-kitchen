@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Recipe Portion</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header class="portion-header">
+    <a class="back-link" href="recipes.html">← Recipe Library</a>
+    <h1 id="portion-title">Recipe Portion</h1>
+    <p class="subtitle" id="portion-subtitle">Ingredients and steps only, for quick cooking.</p>
+  </header>
+
+  <main class="container portion-container">
+    <section class="card portion-card">
+      <div class="portion-photo" id="portion-photo"></div>
+    </section>
+
+    <section class="card portion-card">
+      <div class="portion-top">
+        <h2>Ingredients</h2>
+        <div class="serve-controls">
+          <button type="button" id="portion-minus" aria-label="Decrease servings">−</button>
+          <span id="portion-serve-display">4</span>
+          <button type="button" id="portion-plus" aria-label="Increase servings">+</button>
+        </div>
+      </div>
+      <p class="hint">Serves <span id="portion-serve-count">4</span> people</p>
+      <ul class="ingredients" id="portion-ingredients"></ul>
+    </section>
+
+    <section class="card portion-card">
+      <h2>Steps</h2>
+      <ol class="steps" id="portion-steps"></ol>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>Tip: press <strong>Ctrl/Cmd + P</strong> to print this portion.</p>
+  </footer>
+
+  <script src="js/recipe.js"></script>
+  <script src="js/data/pakistani.js"></script>
+  <script src="js/data/indian.js"></script>
+  <script src="js/data/chinese.js"></script>
+  <script src="js/portion.js"></script>
+</body>
+</html>

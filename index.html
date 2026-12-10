@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Chicken Karahi – Restaurant-Style Recipe</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header class="hero">
+    <div class="hero-overlay">
+      <p class="badge">Pakistani Cuisine</p>
+      <h1>Chicken Karahi</h1>
+      <p class="subtitle">A rich, fragrant, wok-cooked chicken curry with tomatoes, ginger and fresh coriander.</p>
+      <div class="meta-bar" id="meta-bar"></div>
+      <p style="margin-top:20px; display:flex; gap:12px; justify-content:center; flex-wrap:wrap;">
+        <a class="back-link" href="recipe-portion.html">View Recipe Portion →</a>
+        <a class="back-link" href="recipes.html">Browse 500+ Recipes →</a>
+      </p>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="card intro" id="intro"></section>
+
+    <div class="grid">
+      <section class="card" id="ingredients-card">
+        <h2>Ingredients</h2>
+        <p class="hint">Serves <span id="serve-count">4</span> people</p>
+        <div class="serve-controls">
+          <button type="button" id="serve-minus" aria-label="Decrease servings">−</button>
+          <span id="serve-display">4</span>
+          <button type="button" id="serve-plus" aria-label="Increase servings">+</button>
+        </div>
+        <ul class="ingredients" id="ingredients"></ul>
+      </section>
+
+      <section class="card" id="steps-card">
+        <h2>Step-by-Step Instructions</h2>
+        <ol class="steps" id="steps"></ol>
+      </section>
+    </div>
+
+    <section class="card" id="tips-card">
+      <h2>Secret Chef Tricks</h2>
+      <ul class="tips" id="tips"></ul>
+    </section>
+
+    <div class="grid">
+      <section class="card" id="presentation-card">
+        <h2>Presentation Ideas</h2>
+        <ul class="list" id="presentation"></ul>
+      </section>
+
+      <section class="card" id="mistakes-card">
+        <h2>Common Mistakes to Avoid</h2>
+        <ul class="list warn" id="mistakes"></ul>
+      </section>
+    </div>
+
+    <section class="card pairing" id="pairing"></section>
+  </main>
+
+  <footer class="footer">
+    <p>Tip: press <strong>Ctrl/Cmd + P</strong> to print this recipe.</p>
+  </footer>
+
+  <script src="js/recipe.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
